@@ -1,0 +1,7 @@
+name = "creator-hub-youtube"
+main = "index.js"
+compatibility_date = "2026-12-12"
+
+[[kv_namespaces]]
+binding = "TOKENS"
+id = "PREENCHER_COM_ID_DO_KV"
